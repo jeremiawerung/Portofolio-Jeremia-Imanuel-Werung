@@ -270,7 +270,7 @@
                     Cetak Foto Jogja: Business Platform & ID Card Verification System
                 </h3>
                 <p class="text-sm text-ink-2 leading-relaxed mb-4">
-                    As IT Developer &amp; Production Support, built and maintained Cetak Foto Jogja's public reservation website (photo printing &amp; photographer rental) with automated WhatsApp notifications and Airtable logging, plus an internal ID Card Data Verification system with dynamic per-institution field schemas, automated Google Sheets sync, and fuzzy-match conflict resolution with AI checks. Wrote the PRD, user stories, and ERD for 4 core modules and prepared 280+ automated tests. Reconciled student biodata and performed final QA before printing. Live in production across 3 institutions and 600+ records.
+                    As Freelance IT Developer &amp; Production Support at Gracia Photo, built and maintained the Cetak Foto Jogja public reservation website (photo printing &amp; photographer rental) with automated WhatsApp notifications and Airtable logging, plus an internal ID Card Data Verification system with dynamic per-institution field schemas, automated Google Sheets sync, and fuzzy-match conflict resolution with AI checks. Wrote the PRD, user stories, and ERD for 4 core modules and prepared 280+ automated tests with the help of AI. Reconciled student biodata and performed final QA before printing. Live in production across 3 institutions and 600+ records.
                 </p>
                 <div class="flex flex-wrap gap-2">
                     <span class="tag text-xs">Laravel & MySQL</span>

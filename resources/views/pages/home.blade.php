@@ -14,7 +14,7 @@
             RFID attendance system for schools and churches.
         </p>
         <p class="page-lead mt-3">
-            Fresh Information Systems graduate from Universitas Teknologi Yogyakarta, freelancing at GraciaStudio and open to QA and web development roles.
+            Fresh Information Systems graduate from Universitas Teknologi Yogyakarta, freelancing at Gracia Photo and open to QA and web development roles.
         </p>
 
         <div class="mt-7 flex flex-wrap gap-3">

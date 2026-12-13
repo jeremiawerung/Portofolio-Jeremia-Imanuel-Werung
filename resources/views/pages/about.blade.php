@@ -19,6 +19,13 @@
     <hr class="page-divider">
 
     <section>
+        <x-section-heading title="Organizations & Community" lead="Where I've led, volunteered, and kept learning outside of work." />
+        @include('pages.partials.organizations')
+    </section>
+
+    <hr class="page-divider">
+
+    <section>
         <x-section-heading title="Education" lead="My academic background." />
         @include('pages.partials.education')
     </section>

@@ -17,7 +17,7 @@
                 records before they went to print. That habit of double checking is what I bring to QA.
             </p>
             <p>
-                Right now I freelance at GraciaStudio, building RFID attendance for schools and churches, while looking for a QA or
+                Right now I freelance at Gracia Photo, building RFID attendance for schools and churches, while looking for a QA or
                 web development role where I can keep learning from a real product team.
             </p>
         </div>
